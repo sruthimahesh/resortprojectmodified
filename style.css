@@ -1,0 +1,393 @@
+/* Forest Nest Resort - responsive stylesheet */
+:root {
+  --forest: #244b35;
+  --forest-dark: #183626;
+  --cream: #f8f5ef;
+  --gold: #f4c34f;
+  --text: #2d342e;
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  padding-top: 86px; /* space for fixed navbar */
+  font-family: "Montserrat Alternates", sans-serif;
+  color: var(--text);
+  overflow-x: hidden;
+}
+img { max-width: 100%; }
+.navbar { min-height: 86px; }
+.brand-logo {
+  width: 82px;
+  height: 70px;
+  object-fit: contain;
+}
+.navbar .nav-link {
+  color: var(--forest) !important;
+  font-size: .92rem;
+  font-weight: 600;
+  padding: .65rem .7rem;
+}
+.navbar .nav-link:hover,
+.navbar .nav-link.active { color: #b18a2d !important; }
+.navbar .btn { white-space: nowrap; }
+
+.hero-section {
+  background-image:
+    linear-gradient(90deg, rgba(10, 28, 18, .78), rgba(10, 28, 18, .24)),
+    url("https://media.cntraveler.com/photos/6ac57d0460b818bd5be7947d/4:3/w_2540,h_1905,c_limit/Soori%20Bali-SooriBali_Peninsula_001.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+.hero-content .row { min-height: calc(100vh - 86px); }
+.hero-title {
+  font-family: "Oswald", sans-serif;
+  font-size: clamp(2.2rem, 5vw, 4.5rem);
+  line-height: 1.15;
+  margin-bottom: 1.5rem;
+  text-shadow: 0 2px 12px rgba(0,0,0,.25);
+}
+.hero-subtitle {
+  font-size: clamp(1rem, 1.6vw, 1.3rem);
+  line-height: 1.8;
+  max-width: 650px;
+}
+.section-padding { padding: 5rem 0; }
+.about-section { background: var(--cream); }
+.about-image {
+  width: 100%;
+  min-height: 360px;
+  max-height: 560px;
+  object-fit: cover;
+  border-radius: 12px;
+}
+.about-content { padding: clamp(.5rem, 2vw, 2rem); }
+.section-title {
+  font-family: "Oswald", sans-serif;
+  font-size: clamp(2rem, 4vw, 3.2rem);
+  text-align: center;
+  margin-bottom: 1.5rem;
+}
+.section-title span { color: #c18d25; }
+.about-content p {
+  font-size: 1.05rem;
+  line-height: 1.9;
+  text-align: justify;
+}
+.eyebrow {
+  color: #9a752d;
+  font-weight: 700;
+  letter-spacing: .15em;
+  text-transform: uppercase;
+  margin-bottom: .35rem;
+}
+.resort-card {
+  border: 0;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 8px 24px rgba(35, 50, 38, .10);
+  transition: transform .25s ease, box-shadow .25s ease;
+}
+.resort-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 14px 30px rgba(35, 50, 38, .16);
+}
+.resort-card .card-img-top {
+  height: 250px;
+  object-fit: cover;
+}
+.resort-card .card-title {
+  font-family: "Oswald", sans-serif;
+  font-size: 1.35rem;
+  margin: 0;
+}
+.gallery-image {
+  height: clamp(260px, 55vw, 600px);
+  object-fit: cover;
+}
+.resort-footer {
+  padding: 3.5rem 0;
+  color: #fff;
+  background:
+    linear-gradient(rgba(18, 49, 31, .88), rgba(18, 49, 31, .88)),
+    url("https://img.magnific.com/free-photo/luxury-plain-green-gradient-abstract-studio-background-empty-room-with-space-your-text-picture_1258-71028.jpg?semt=ais_hybrid&w=740&q=80");
+  background-size: cover;
+  background-position: center;
+}
+.resort-footer h2 {
+  font-family: "Oswald", sans-serif;
+  font-size: 2rem;
+}
+.resort-footer a { color: #ffe08a; text-decoration: none; }
+.resort-footer a:hover { text-decoration: underline; }
+.ourpack {
+    background:
+        linear-gradient(
+            rgba(20, 52, 34, 0.80),
+            rgba(20, 52, 34, 0.80)
+        ),
+        url("./images/resort-bg.jpg");
+
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+
+    padding: 60px 0;
+}
+
+
+/* ================= HEADING ================= */
+
+.package-heading {
+    max-width: 850px;
+    margin: auto;
+}
+
+.package-heading h4 {
+    letter-spacing: 3px;
+    font-size: 22px;
+}
+
+.package-heading h1 {
+    font-size: clamp(35px, 5vw, 65px);
+    font-weight: 600;
+    line-height: 1.2;
+}
+
+.package-description {
+    font-size: clamp(16px, 2vw, 22px);
+    line-height: 1.8;
+    max-width: 800px;
+    margin: auto;
+}
+
+
+/* ================= PACKAGE CARDS ================= */
+
+.package-card {
+    position: relative;
+    background-color: #fffdf8;
+    border: none;
+    border-radius: 15px;
+    overflow: hidden;
+
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+
+    transition: transform 0.3s ease;
+}
+
+.package-card:hover {
+    transform: translateY(-5px);
+}
+
+.package-card .card-body {
+    padding: 30px;
+}
+
+.package-card .card-title {
+    font-size: 28px;
+    font-weight: 600;
+    color: #245c3b;
+    margin-top: 25px;
+    margin-bottom: 20px;
+}
+
+.package-card p {
+    font-size: 17px;
+    line-height: 1.7;
+}
+
+.package-card h5 {
+    font-size: 19px;
+    font-weight: 600;
+}
+
+
+/* ================= PACKAGE BADGE ================= */
+
+.newtag {
+    position: absolute;
+    top: 15px;
+    right: 15px;
+
+    background-color: #d8ad52;
+    color: #25251f;
+
+    padding: 8px 15px;
+    border-radius: 30px;
+
+    font-size: 14px;
+    font-weight: 600;
+
+    z-index: 1;
+}
+
+
+/* ================= PACKAGE LIST ================= */
+
+.package-list {
+    padding-left: 20px;
+    margin-top: 20px;
+    margin-bottom: 25px;
+}
+
+.package-list li {
+    font-size: 16px;
+    line-height: 1.8;
+    margin-bottom: 8px;
+}
+
+
+/* ================= CARD BOTTOM ================= */
+
+.package-bottom {
+    border-top: 1px solid #e5dfd5;
+    padding-top: 20px;
+    margin-top: 20px;
+}
+
+.package-bottom h5 {
+    margin-bottom: 15px;
+}
+
+.package-bottom .btn {
+    font-size: 17px;
+    padding: 12px 15px;
+    font-weight: 600;
+    white-space: normal;
+}
+
+
+/* ================= EXCLUSIVE CARD ================= */
+
+.card1 {
+    position: relative;
+
+    background:
+        linear-gradient(
+            rgba(20, 52, 34, 0.88),
+            rgba(20, 52, 34, 0.88)
+        ),
+        url("./images/resort-bg.jpg");
+
+    background-position: center;
+    background-size: cover;
+
+    color: white;
+
+    padding: 40px;
+    border-radius: 15px;
+
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+.exclusive-content {
+    max-width: 750px;
+}
+
+.card1 h2 {
+    font-size: 35px;
+    margin-top: 25px;
+    margin-bottom: 20px;
+}
+
+.card1 p {
+    font-size: 20px;
+    line-height: 1.7;
+}
+
+.card1 .package-bottom {
+    border-top-color: rgba(255, 255, 255, 0.3);
+}
+
+.footer {
+    background:
+        linear-gradient(
+            rgba(20, 52, 34, 0.85),
+            rgba(20, 52, 34, 0.85)
+        ),
+        url("./images/footer-bg.jpg");
+
+    background-position: center;
+    background-size: cover;
+
+    padding: 45px 0;
+    color: white;
+}
+
+.footer h3 {
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+.footer h5 {
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+
+.footer p {
+    font-size: 16px;
+}
+
+.footer a {
+    color: white;
+    text-decoration: none;
+}
+
+.footer a:hover {
+    text-decoration: underline;
+}
+
+.footer-section {
+    background-image: linear-gradient(
+        rgba(0, 40, 20, 0.7),
+        rgba(0, 40, 20, 0.8)
+    ), url("https://img.magnific.com/free-photo/luxury-plain-green-gradient-abstract-studio-background-empty-room-with-space-your-text-picture_1258-71028.jpg?semt=ais_hybrid&w=740&q=80");
+
+    background-size: cover;
+    background-position: center;
+}
+
+.footer-section h3 {
+    font-family: 'Oswald', sans-serif;
+    margin-bottom: 20px;
+}
+
+.footer-section h4,
+.footer-section h5 {
+    font-size: 16px;
+    margin-bottom: 15px;
+}
+
+.footer-section a {
+    text-decoration: none;
+}
+
+
+
+
+@media (max-width: 991.98px) {
+  body { padding-top: 76px; }
+  .navbar { min-height: 76px; }
+  .brand-logo { width: 70px; height: 60px; }
+  .navbar-collapse { padding: .75rem 0 1rem; }
+  .navbar-nav { align-items: flex-start !important; }
+  .hero-content .row { min-height: calc(85vh - 76px); }
+  .hero-section { background-position: 60% center; }
+  .section-padding { padding: 3.5rem 0; }
+}
+@media (max-width: 575.98px) {
+  body { padding-top: 70px; }
+  .navbar { min-height: 70px; }
+  .brand-logo { width: 62px; height: 54px; }
+  .hero-content .row { min-height: 78vh; padding-top: 2rem; padding-bottom: 2rem; }
+  .hero-title { font-size: 2.25rem; }
+  .hero-subtitle { font-size: 1rem; line-height: 1.65; }
+  .about-image { min-height: 250px; }
+  .about-content { padding: .5rem 0; }
+  .about-content p { font-size: .95rem; }
+  .resort-card .card-img-top { height: 220px; }
+  .resort-footer { padding: 2.5rem 0; }
+}

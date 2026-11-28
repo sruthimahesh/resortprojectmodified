@@ -1,0 +1,406 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Forest Nest Resort</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+      <!-- favicon -->
+   <link rel="shortcut icon" href="https://cdn.pixabay.com/photo/2019/07/29/20/18/resort-4371463_1280.png" type="image/x-icon">
+ 
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat+Alternates:wght@400;500;600;700;800&family=Oswald:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        body {
+            padding-top: 85px;
+            overflow-x: hidden;
+        }
+
+        /* Navbar */
+        .brand-logo {
+            width: 75px;
+            height: 65px;
+            object-fit: contain;
+        }
+
+        .navbar-nav .nav-link {
+            font-weight: 500;
+            margin: 0 8px;
+        }
+
+        /* Adventure Section */
+        .adventureContainer {
+            padding: 50px 0;
+        }
+
+        .adventureContainer h1 {
+            font-size: clamp(28px, 4vw, 45px);
+            margin-bottom: 20px;
+        }
+
+        .adventureContainer > .container > p {
+            font-size: clamp(17px, 2.5vw, 24px) !important;
+        }
+
+        /* Cards */
+        .adventure-card {
+            height: 100%;
+            border: none;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.12);
+            transition: transform 0.3s ease;
+        }
+
+        .adventure-card:hover {
+            transform: translateY(-7px);
+        }
+
+        .adventure-card img {
+            width: 100%;
+            height: 250px;
+            object-fit: cover;
+        }
+
+        .adventure-card .card-body {
+            padding: 20px;
+        }
+
+        .adventure-card .card-title {
+            font-size: 24px;
+            font-weight: 600;
+        }
+
+        .adventure-card p {
+            font-size: 16px;
+            line-height: 1.7;
+        }
+
+        /* Footer */
+        footer {
+            background-size: cover;
+            background-position: center;
+        }
+
+        /* Mobile */
+        @media (max-width: 576px) {
+
+            body {
+                padding-top: 75px;
+            }
+
+            .adventureContainer {
+                padding: 30px 15px;
+            }
+
+            .adventure-card img {
+                height: 220px;
+            }
+
+            .adventure-card .card-title {
+                font-size: 21px;
+            }
+
+            footer .footer-content {
+                text-align: center;
+                padding: 20px !important;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-white fixed-top shadow-sm">
+
+        <div class="container">
+
+            <a class="navbar-brand" href="index.html">
+                <img src="./images/logo.jpg"
+                     alt="Forest Nest Resort logo"
+                     class="brand-logo">
+            </a>
+
+            <button class="navbar-toggler" type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#mainNavbar"
+                aria-controls="mainNavbar"
+                aria-expanded="false"
+                aria-label="Toggle navigation">
+
+                <span class="navbar-toggler-icon"></span>
+
+            </button>
+
+            <div class="collapse navbar-collapse" id="mainNavbar">
+
+                <ul class="navbar-nav ms-auto align-items-lg-center">
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="./index.html">The Resort</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="./ourpack.html">Our Packages</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="./spawellness.html">Spa &amp; Wellness</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link active" href="./Adventure.html">Adventures</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="./findus.html">Find Us</a>
+                    </li>
+
+                </ul>
+
+                <a href="./planyourstay.html"
+                   class="btn btn-outline-success ms-lg-3 mt-3 mt-lg-0">
+
+                    Plan Your Stay ↗
+
+                </a>
+
+            </div>
+        </div>
+    </nav>
+
+
+    <!-- Adventure Section -->
+    <section class="adventureContainer">
+
+        <div class="container">
+
+            <h1 class="text-center fw-bold text-success" id="adventureId">
+                Nature &amp; Adventure Experiences
+            </h1>
+
+            <p class="text-success text-center mb-5">
+                Forest Nest's wilderness is your playground—from canopy-level
+                thrills to stream-side explorations.
+            </p>
+
+
+            <!-- First Row -->
+            <div class="row g-4 mb-4">
+
+                <!-- Card 1 -->
+                <div class="col-12 col-md-6 col-lg-4">
+
+                    <div class="card adventure-card">
+
+                        <img src="./images/hangingbridge.webp"
+                             class="card-img-top"
+                             alt="Hanging Bridge Walk">
+
+                        <div class="card-body">
+
+                            <h5 class="card-title">
+                                Hanging Bridge Walk
+                            </h5>
+
+                            <p>
+                                Walk 150 feet above the forest floor on our
+                                iconic suspended bridge. Morning mist, bird
+                                songs, and valley views create an unforgettable
+                                sensory experience.
+                            </p>
+
+                        </div>
+                    </div>
+                </div>
+
+
+                <!-- Card 2 -->
+                <div class="col-12 col-md-6 col-lg-4">
+
+                    <div class="card adventure-card">
+
+                        <img src="./images/zipline.webp"
+                             class="card-img-top"
+                             alt="Zip Line Through Canopy">
+
+                        <div class="card-body">
+
+                            <h5 class="card-title">
+                                Zip Line Through Canopy
+                            </h5>
+
+                            <p>
+                                Soar 300 meters through three forest zones at
+                                40 km/hour. Feel your heart race as you fly
+                                like Wayanad's birds through changing ecosystems.
+                            </p>
+
+                        </div>
+                    </div>
+                </div>
+
+
+                <!-- Card 3 -->
+                <div class="col-12 col-md-6 col-lg-4">
+
+                    <div class="card adventure-card">
+
+                        <img src="./images/poolexp.webp"
+                             class="card-img-top"
+                             alt="Infinity Pool Experience">
+
+                        <div class="card-body">
+
+                            <h5 class="card-title">
+                                Infinity Pool Experience
+                            </h5>
+
+                            <p>
+                                A naturally fed pool that stays at the hills'
+                                own temperature, cool and refreshing, with
+                                panoramic views across the valley. Separate
+                                children's section and sun loungers.
+                            </p>
+
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+
+            <!-- Second Row -->
+            <div class="row g-4">
+
+                <!-- Card 4 -->
+                <div class="col-12 col-md-6 col-lg-4">
+
+                    <div class="card adventure-card">
+
+                        <img src="./images/archery.webp"
+                             class="card-img-top"
+                             alt="Archery Experience">
+
+                        <div class="card-body">
+
+                            <h5 class="card-title">
+                                Archery Experience
+                            </h5>
+
+                            <p>
+                                Learn traditional bow and arrow techniques
+                                in our forest-surrounded range. Connection
+                                to Kerala's Kalaripayattu martial arts heritage.
+                            </p>
+
+                        </div>
+                    </div>
+                </div>
+
+
+                <!-- Card 5 -->
+                <div class="col-12 col-md-6 col-lg-4">
+
+                    <div class="card adventure-card">
+
+                        <img src="./images/waterfall.webp"
+                             class="card-img-top"
+                             alt="Stream Walk and Waterfall">
+
+                        <div class="card-body">
+
+                            <h5 class="card-title">
+                                Stream Walk &amp; Waterfall
+                            </h5>
+
+                            <p>
+                                Wade through crystal-clear Karanchi stream
+                                to our 40-foot artificial waterfall. Safe
+                                swimming in a natural pool setting with
+                                lifeguard supervision.
+                            </p>
+
+                        </div>
+                    </div>
+                </div>
+
+
+                <!-- Card 6 -->
+                <div class="col-12 col-md-6 col-lg-4">
+
+                    <div class="card adventure-card">
+
+                        <img src="./images/guide.webp"
+                             class="card-img-top"
+                             alt="Guided Nature Trails">
+
+                        <div class="card-body">
+
+                            <h5 class="card-title">
+                                Guided Nature Trails
+                            </h5>
+
+                            <p>
+                                Nature walk with our resort team through
+                                diverse trails. Learn to identify 50+ plants,
+                                spot rare butterflies, and understand
+                                Western Ghats ecology.
+                            </p>
+
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- Footer -->
+    <footer style="background-image: url('https://img.magnific.com/free-photo/luxury-plain-green-gradient-abstract-studio-background-empty-room-with-space-your-text-picture_1258-71028.jpg?semt=ais_hybrid&w=740&q=80');">
+
+        <div class="container">
+
+            <div class="row">
+
+                <div class="col-lg-4 col-md-6 col-12 footer-content mt-5 mb-4 text-light">
+
+                    <h3>Forest Nest Resort</h3>
+
+                    <h5>Athirappilly, Kerala</h5>
+
+                    <h5>
+                        Front desk on WhatsApp: 9846606012
+                    </h5>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </footer>
+
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>

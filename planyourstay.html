@@ -1,0 +1,489 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Forest Nest Resort - Plan Your Stay</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+      <!-- favicon -->
+   <link rel="shortcut icon" href="https://cdn.pixabay.com/photo/2019/07/29/20/18/resort-4371463_1280.png" type="image/x-icon">
+ 
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat+Alternates:wght@400;500;600;700;800&family=Oswald:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <style>
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: 'Montserrat Alternates', sans-serif;
+        }
+
+        /* Navbar */
+
+        .navbar {
+            padding: 10px 0;
+        }
+
+        .brand-logo {
+            width: 75px;
+            height: 65px;
+            object-fit: contain;
+        }
+
+        .navbar-nav .nav-link {
+            font-weight: 600;
+            margin: 0 8px;
+            color: #333;
+        }
+
+        .navbar-nav .nav-link:hover,
+        .navbar-nav .nav-link.active {
+            color: #198754;
+        }
+
+        /* Plan Your Stay Section */
+
+        .planyourstayClass {
+            min-height: 100vh;
+            padding: 150px 20px 80px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+
+            background:
+                linear-gradient(rgba(0, 0, 0, 0.55),
+                rgba(0, 0, 0, 0.55)),
+                url("https://images.unsplash.com/photo-1448375240586-882707db888b?w=1600");
+
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+        }
+
+        .plandateContainer {
+            width: 100%;
+            max-width: 1050px;
+            padding: 45px;
+            background: rgba(255, 255, 255, 0.93);
+            border-radius: 15px;
+        }
+
+        #planHead {
+            text-align: center;
+            font-family: 'Oswald', sans-serif;
+            font-size: 42px;
+            font-weight: 600;
+            color: #fff;
+        }
+
+        .formClass label {
+            font-size: 16px;
+            font-weight: 600;
+            color: #344b38;
+        }
+
+        .formClass .form-control,
+        .formClass .form-select {
+            min-height: 55px;
+            border: 1px solid #b8c8ba;
+            border-radius: 8px;
+            font-size: 15px;
+        }
+
+        .formClass .form-control:focus,
+        .formClass .form-select:focus {
+            border-color: #198754;
+            box-shadow: 0 0 0 0.2rem rgba(25, 135, 84, 0.15);
+        }
+
+        .whatsapp-btn {
+            min-height: 55px;
+            font-size: 16px;
+            font-weight: 600;
+        }
+
+        /* Footer */
+
+        .planFooter {
+            background:
+                linear-gradient(rgba(0, 0, 0, 0.65),
+                rgba(0, 0, 0, 0.65)),
+                url("https://images.unsplash.com/photo-1448375240586-882707db888b?w=1200");
+
+            background-size: cover;
+            background-position: center;
+            padding: 40px 20px;
+        }
+
+        .planFooter h3 {
+            font-family: 'Oswald', sans-serif;
+            font-size: 28px;
+        }
+
+        .planFooter h4 {
+            font-size: 16px;
+            margin-top: 15px;
+        }
+
+        /* Tablet */
+
+        @media (max-width: 991px) {
+
+            .navbar-nav {
+                padding-top: 15px;
+            }
+
+            .navbar-nav .nav-link {
+                padding: 10px 0;
+            }
+
+            .plandateContainer {
+                max-width: 750px;
+                padding: 35px;
+            }
+
+            #planHead {
+                font-size: 36px;
+            }
+
+        }
+
+        /* Mobile */
+
+        @media (max-width: 576px) {
+
+            .brand-logo {
+                width: 60px;
+                height: 55px;
+            }
+
+            .planyourstayClass {
+                padding: 120px 15px 50px;
+            }
+
+            .plandateContainer {
+                padding: 22px 18px;
+                border-radius: 12px;
+            }
+
+            #planHead {
+                font-size: 29px;
+                margin-bottom: 25px !important;
+            }
+
+            .formClass label {
+                font-size: 14px;
+                margin-bottom: 8px !important;
+            }
+
+            .formClass .form-control,
+            .formClass .form-select {
+                min-height: 48px;
+                font-size: 14px;
+            }
+
+            .whatsapp-btn {
+                font-size: 13px;
+                padding: 12px 8px;
+            }
+
+            .planFooter {
+                text-align: center;
+                padding: 30px 15px;
+            }
+
+            .planFooter h3 {
+                font-size: 23px;
+            }
+
+            .planFooter h4 {
+                font-size: 14px;
+            }
+
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <!-- Navbar -->
+
+    <nav class="navbar navbar-expand-lg navbar-light bg-white fixed-top shadow-sm">
+
+        <div class="container">
+
+            <a class="navbar-brand" href="index.html">
+                <img src="./images/logo.jpg"
+                    alt="Forest Nest Resort logo"
+                    class="brand-logo">
+            </a>
+
+            <button class="navbar-toggler" type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#mainNavbar"
+                aria-controls="mainNavbar"
+                aria-expanded="false"
+                aria-label="Toggle navigation">
+
+                <span class="navbar-toggler-icon"></span>
+
+            </button>
+
+            <div class="collapse navbar-collapse" id="mainNavbar">
+
+                <ul class="navbar-nav ms-auto align-items-lg-center">
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="./index.html">The Resort</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="./ourpack.html">Our Packages</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="./spawellness.html">Spa & Wellness</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="./Adventure.html">Adventures</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="./findus.html">Find Us</a>
+                    </li>
+
+                </ul>
+
+                <a href="./planyourstay.html"
+                    class="btn btn-outline-success ms-lg-3 mt-3 mt-lg-0">
+
+                    Plan Your Stay ↗
+
+                </a>
+
+            </div>
+
+        </div>
+
+    </nav>
+
+
+    <!-- Plan Your Stay Section -->
+
+    <section class="planyourstayClass">
+
+        <div class="plandateContainer">
+
+            <h1 id="planHead" class="text-white">
+                Tell us your dates
+            </h1>
+
+            <form class="formClass row g-4">
+
+                <!-- Package -->
+
+                <div class="col-12 col-md-6">
+
+                    <label for="package" class="form-label">
+                        Package
+                    </label>
+
+                    <select class="form-select fw-bold" id="package">
+
+                        <option selected>Not Sure Yet</option>
+                        <option value="RainForest Rest">RainForest Rest (1 Night)</option>
+                        <option value="Fall & Forest Romance">Fall & Forest Romance (2 Nights)</option>
+                        <option value="Fall & Forest Wellness">Fall & Forest Wellness (2 Nights)</option>
+                        <option value="Weekend Escape">Weekend Escape (2 Nights)</option>
+                        <option value="Stay & Dine">Stay & Dine (1 or 2 Nights)</option>
+
+                    </select>
+
+                </div>
+
+
+                <!-- Check In Date -->
+
+                <div class="col-12 col-md-6">
+
+                    <label for="checkin" class="form-label">
+                        Check In Date
+                    </label>
+
+                    <input type="date"
+                        class="form-control fw-bold"
+                        id="checkin"
+                        required>
+
+                </div>
+
+
+                <!-- Nights -->
+
+                <div class="col-12 col-md-6">
+
+                    <label for="nights" class="form-label">
+                        Nights
+                    </label>
+
+                    <select class="form-select fw-bold" id="nights">
+
+                        <option selected disabled>Select</option>
+                        <option value="1">1 Night</option>
+                        <option value="2">2 Nights</option>
+
+                    </select>
+
+                </div>
+
+
+                <!-- Guests -->
+
+                <div class="col-12 col-md-6">
+
+                    <label for="guests" class="form-label">
+                        Guests
+                    </label>
+
+                    <input type="number"
+                        class="form-control fw-bold"
+                        id="guests"
+                        placeholder="No. of Guests"
+                        min="1"
+                        required>
+
+                </div>
+
+
+                <!-- Name -->
+
+                <div class="col-12">
+
+                    <label for="name" class="form-label">
+                        Your Name
+                    </label>
+
+                    <input type="text"
+                        class="form-control fw-bold"
+                        id="name"
+                        placeholder="Enter Your Name"
+                        required>
+
+                </div>
+
+
+                <!-- WhatsApp Button -->
+
+                <div class="col-12">
+
+                    <a href="#"
+                        onclick="sendWhatsApp(event)"
+                        class="btn btn-outline-success rounded-pill w-100 whatsapp-btn">
+
+                        <i class="fa-brands fa-whatsapp me-2"></i>
+
+                        Send Enquiry On WhatsApp
+
+                    </a>
+
+                </div>
+
+            </form>
+
+        </div>
+
+    </section>
+
+
+    <!-- Footer -->
+
+    <footer class="planFooter">
+
+        <div class="container">
+
+            <div class="row">
+
+                <div class="col-12 col-md-6 col-lg-4 text-light">
+
+                    <h3>Forest Nest Resort</h3>
+
+                    <h4>Athirappilly, Kerala</h4>
+
+                    <h4>
+                        <i class="fa-brands fa-whatsapp me-2"></i>
+                        Front desk on WhatsApp: 9846606012
+                    </h4>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </footer>
+
+
+    <!-- Bootstrap JS -->
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- WhatsApp Enquiry -->
+
+    <script>
+
+        function sendWhatsApp(event) {
+
+            event.preventDefault();
+
+            let packageName = document.getElementById("package").value;
+            let checkin = document.getElementById("checkin").value;
+            let nights = document.getElementById("nights").value;
+            let guests = document.getElementById("guests").value;
+            let name = document.getElementById("name").value;
+
+            if (!checkin || !nights || !guests || !name) {
+                alert("Please fill all the required details.");
+                return;
+            }
+
+            let message =
+                "Hello Forest Nest Resort!" +
+                "\nName: " + name +
+                "\nPackage: " + packageName +
+                "\nCheck-in Date: " + checkin +
+                "\nNights: " + nights +
+                "\nGuests: " + guests;
+
+            let whatsappNumber = "919846606012";
+
+            let url = "https://wa.me/" + whatsappNumber +
+                "?text=" + encodeURIComponent(message);
+
+            window.open(url, "_blank");
+
+        }
+
+    </script>
+
+</body>
+
+</html>
